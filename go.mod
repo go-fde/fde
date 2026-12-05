@@ -9,7 +9,7 @@ require (
 	github.com/go-fde/clear v0.1.0
 	github.com/go-fde/luks v0.5.2
 	github.com/go-fde/veracrypt v0.8.1
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 )
 
 require (
