@@ -9,7 +9,7 @@ require (
 	github.com/go-fde/clear v0.1.0
 	github.com/go-fde/luks v0.5.2
 	github.com/go-fde/veracrypt v0.8.1
-	golang.org/x/crypto v0.60.0
+	golang.org/x/crypto v0.61.0
 )
 
 require (
@@ -24,5 +24,5 @@ require (
 	github.com/go-encryptions/whirlpool v0.4.1 // indirect
 	github.com/go-encryptions/xts v0.3.2 // indirect
 	github.com/go-simd/adler32 v0.3.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )
