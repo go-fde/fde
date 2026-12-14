@@ -8,8 +8,8 @@ github.com/go-encryptions/ccm v0.1.1 h1:bKwCdV0VESujynPXchslrB83CBPmTo/g2IqBKS77
 github.com/go-encryptions/ccm v0.1.1/go.mod h1:N6dSqzbwzd+65hl2B8C/8S0avlWhGCbfY1DdAXSm0vo=
 github.com/go-encryptions/hmac v0.1.0 h1:UNlHdrnKQ83bgYK/QbAmawkaedE0fz9oVqa9spmZaRo=
 github.com/go-encryptions/hmac v0.1.0/go.mod h1:ZVYztBfG5q/Bh9ITfw+CpgXM5Zrj2SV4TelafA5KT90=
-github.com/go-encryptions/kdfbudget v0.1.1 h1:mT0Yf4BqslzzSuTEXWE2E0BgSigw1Ha66nYtwyZLHpI=
-github.com/go-encryptions/kdfbudget v0.1.1/go.mod h1:8mdvU3fDl6oyWKcTBOSI6Ws+sxZBYOxSPc9i4bpDzS0=
+github.com/go-encryptions/kdfbudget v0.2.1 h1:bxDKCWLWO555heQIL/0sk2tRHR16XvgAnonAJMctj7c=
+github.com/go-encryptions/kdfbudget v0.2.1/go.mod h1:8mdvU3fDl6oyWKcTBOSI6Ws+sxZBYOxSPc9i4bpDzS0=
 github.com/go-encryptions/kuznyechik v0.1.1 h1:ZnEcII/2tGaDIpTQZkFr6MTuQaP1orXSGQ0+s3YOrYw=
 github.com/go-encryptions/kuznyechik v0.1.1/go.mod h1:NjtF55qcESMhbcr2xL0JAunEAgpln4hIswf9PnwkCgw=
 github.com/go-encryptions/serpent v0.4.1 h1:aRggwpyQX9brshCPR2XqxTJxqAHUnfis1xO8/m0ur8I=

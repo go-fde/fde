@@ -3,7 +3,7 @@ module github.com/go-fde/fde
 go 1.27.1
 
 require (
-	github.com/go-encryptions/kdfbudget v0.1.1
+	github.com/go-encryptions/kdfbudget v0.2.1
 	github.com/go-fde/apfs v0.5.1
 	github.com/go-fde/bitlocker v0.2.0
 	github.com/go-fde/clear v0.1.0
